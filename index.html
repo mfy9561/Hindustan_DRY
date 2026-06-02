@@ -114,9 +114,10 @@ nav.scrolled .hamburger span{background:var(--forest-deep);}
 .btn:hover svg{transform:translateX(4px);}
 .divider-gold{width:40px;height:1px;background:var(--gold);margin:20px 0;}
 
+/* ═══ HERO — DESKTOP ═══ */
 .hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;}
 .hero-bg{position:absolute;inset:0;background:var(--forest-deep);z-index:0;}
-.hero-bg-img{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=1600&q=80') center/cover;opacity:.12;z-index:1;}
+.hero-bg-img{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=800&q=80&auto=format&fit=crop') center/cover;opacity:.12;z-index:1;}
 .hero-bg-grain{position:absolute;inset:0;z-index:2;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");opacity:.4;}
 .hero-left{position:relative;z-index:10;display:flex;flex-direction:column;justify-content:center;padding:120px 8vw 80px 8vw;grid-column:1;}
 .hero-established{display:flex;align-items:center;gap:12px;margin-bottom:48px;}
@@ -132,7 +133,7 @@ nav.scrolled .hamburger span{background:var(--forest-deep);}
 .hero-stat-label{font-size:9px;font-weight:300;letter-spacing:.22em;color:rgba(255,255,255,.35);text-transform:uppercase;margin-top:5px;}
 .hero-right{position:relative;z-index:10;grid-column:2;display:grid;grid-template-rows:55% 45%;grid-template-columns:1fr 1fr;gap:3px;padding-top:72px;}
 .hero-img{overflow:hidden;position:relative;}
-.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 8s ease;}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 8s ease;}
 .hero-img:hover img{transform:scale(1.1);}
 .hero-img.span2{grid-column:span 2;}
 .hero-img-label{position:absolute;bottom:16px;left:16px;font-size:9px;font-weight:300;letter-spacing:.3em;text-transform:uppercase;color:rgba(247,243,236,.6);background:rgba(12,31,19,.5);padding:5px 10px;backdrop-filter:blur(8px);}
@@ -164,7 +165,7 @@ nav.scrolled .hamburger span{background:var(--forest-deep);}
 .cat-cell:nth-child(3){grid-column:9/13;grid-row:1;}
 .cat-cell:nth-child(4){grid-column:1/5;grid-row:2;}
 .cat-cell:nth-child(5){grid-column:5/13;grid-row:2;}
-.cat-cell img{width:100%;height:100%;object-fit:cover;transform:scale(1.03);transition:transform .8s cubic-bezier(.25,.46,.45,.94);}
+.cat-cell img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.03);transition:transform .8s cubic-bezier(.25,.46,.45,.94);}
 .cat-cell:hover img{transform:scale(1.09);}
 .cat-overlay{position:absolute;inset:0;background:linear-gradient(160deg,transparent 40%,rgba(8,20,12,.85) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px;transition:background .4s;}
 .cat-cell:hover .cat-overlay{background:linear-gradient(160deg,rgba(8,20,12,.1) 0%,rgba(8,20,12,.9) 100%);}
@@ -190,7 +191,7 @@ nav.scrolled .hamburger span{background:var(--forest-deep);}
 .feat-card{background:var(--white);cursor:pointer;transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s;}
 .feat-card:hover{transform:translateY(-8px);box-shadow:0 32px 64px rgba(12,31,19,.12);}
 .feat-img{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--parchment-dark);}
-.feat-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .8s cubic-bezier(.16,1,.3,1);}
+.feat-img img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform .8s cubic-bezier(.16,1,.3,1);}
 .feat-card:hover .feat-img img{transform:scale(1.08);}
 .feat-badge{position:absolute;top:14px;left:14px;font-size:8px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;background:var(--forest-deep);color:var(--gold-pale);}
 .feat-badge.gold-badge{background:var(--gold);color:var(--forest-deep);}
@@ -209,7 +210,7 @@ nav.scrolled .hamburger span{background:var(--forest-deep);}
 .hamper-section{background:var(--white);padding:120px 0;overflow:hidden;}
 .hamper-inner{display:grid;grid-template-columns:1fr 1fr;}
 .hamper-visual{position:relative;background:var(--forest-deep);display:flex;align-items:stretch;min-height:640px;}
-.hamper-img-main{width:100%;height:100%;object-fit:cover;opacity:.7;}
+.hamper-img-main{width:100%;height:100%;object-fit:cover;display:block;opacity:.7;}
 .hamper-overlay-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:52px 48px;}
 .hamper-tag{display:inline-block;background:var(--gold);color:var(--forest-deep);font-size:9px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;padding:7px 14px;margin-bottom:16px;width:fit-content;}
 .hamper-visual-title{font-family:var(--serif);font-size:clamp(32px,3.5vw,52px);font-weight:400;color:var(--white);line-height:1.05;}
@@ -279,7 +280,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 .prod-card{background:var(--white);cursor:pointer;transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s;}
 .prod-card:hover{transform:translateY(-6px);box-shadow:0 24px 56px rgba(12,31,19,.1);}
 .prod-img-wrap{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--parchment-dark);}
-.prod-img-wrap img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .7s cubic-bezier(.16,1,.3,1);}
+.prod-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform .7s cubic-bezier(.16,1,.3,1);}
 .prod-card:hover .prod-img-wrap img{transform:scale(1.08);}
 .prod-badge{position:absolute;top:12px;left:12px;font-size:8px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;background:var(--forest-deep);color:var(--gold-pale);}
 .prod-badge.new{background:var(--gold);color:var(--forest-deep);}
@@ -299,7 +300,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 .modal{background:var(--white);width:100%;max-width:960px;max-height:90vh;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;position:relative;transform:scale(.94) translateY(24px);transition:transform .4s cubic-bezier(.16,1,.3,1);}
 .modal-overlay.open .modal{transform:scale(1) translateY(0);}
 .modal-img-side{position:sticky;top:0;height:520px;overflow:hidden;background:var(--parchment-dark);}
-.modal-img-side img{width:100%;height:100%;object-fit:cover;}
+.modal-img-side img{width:100%;height:100%;object-fit:cover;display:block;}
 .modal-close{position:absolute;top:16px;right:16px;z-index:2;width:38px;height:38px;background:rgba(255,255,255,.95);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:18px;color:var(--ink-muted);transition:all .25s;}
 .modal-close:hover{background:var(--forest-deep);color:white;}
 .modal-content{padding:44px 40px;}
@@ -340,7 +341,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 .cart-empty-text{font-family:var(--serif);font-size:22px;color:var(--ink-muted);}
 .cart-empty-sub{font-size:12px;color:var(--ink-light);margin-top:6px;}
 .cart-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(192,154,64,.08);align-items:flex-start;}
-.cart-item-img{width:68px;height:68px;object-fit:cover;flex-shrink:0;background:var(--parchment-dark);}
+.cart-item-img{width:68px;height:68px;object-fit:cover;flex-shrink:0;background:var(--parchment-dark);display:block;}
 .cart-item-info{flex:1;}
 .cart-item-name{font-family:var(--serif);font-size:17px;font-weight:400;color:var(--forest-deep);line-height:1.2;}
 .cart-item-wt{font-size:10px;color:var(--ink-light);margin-top:2px;letter-spacing:.08em;}
@@ -384,12 +385,12 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 
 .about-page{padding-top:72px;}
 .about-hero{background:var(--forest-deep);min-height:70vh;display:flex;align-items:flex-end;padding:80px 8vw;position:relative;overflow:hidden;}
-.about-hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80') center/cover;opacity:.18;}
+.about-hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&q=80&auto=format&fit=crop') center/cover;opacity:.18;}
 .about-hero-content{position:relative;z-index:1;max-width:700px;}
 .about-hero-year{font-family:var(--serif);font-size:clamp(100px,15vw,200px);font-weight:400;color:rgba(192,154,64,.08);position:absolute;right:4vw;bottom:-30px;line-height:1;pointer-events:none;letter-spacing:-.04em;}
 .about-story{padding:100px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center;background:var(--white);}
 .about-story-img{position:relative;}
-.about-story-img img{width:100%;aspect-ratio:3/4;object-fit:cover;}
+.about-story-img img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;}
 .about-story-img::after{content:'';position:absolute;bottom:-24px;right:-24px;width:60%;height:60%;border:2px solid rgba(192,154,64,.3);z-index:-1;}
 .about-story-year-badge{position:absolute;top:24px;left:-24px;background:var(--gold);color:var(--forest-deep);padding:18px 22px;text-align:center;}
 .about-year-num{font-family:var(--serif);font-size:36px;font-weight:500;line-height:1;}
@@ -411,7 +412,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 .about-team{padding:100px 8vw;background:var(--white);}
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px;}
 .team-card{text-align:center;}
-.team-img{width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:20px;filter:grayscale(20%);transition:filter .4s;}
+.team-img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;margin-bottom:20px;filter:grayscale(20%);transition:filter .4s;}
 .team-card:hover .team-img{filter:grayscale(0);}
 .team-name{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--forest-deep);}
 .team-role{font-size:10px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-muted);margin-top:4px;}
@@ -439,6 +440,9 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 .contact-map-placeholder p{font-family:var(--serif);font-size:18px;}
 .contact-map-placeholder span{font-size:12px;font-weight:300;color:var(--ink-light);}
 
+/* ══════════════════════════════════════════
+   RESPONSIVE — 1100px
+══════════════════════════════════════════ */
 @media(max-width:1100px){
   .categories-bento{grid-template-rows:360px 240px;}
   .featured-scroll{grid-template-columns:repeat(2,1fr);}
@@ -448,19 +452,83 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
   .philosophy-col{padding:0;}
   .footer-top{grid-template-columns:1fr 1fr;gap:40px;}
 }
+
+/* ══════════════════════════════════════════
+   RESPONSIVE — 900px (TABLET / MOBILE)
+   HERO COMPLETELY REFIXED HERE
+══════════════════════════════════════════ */
 @media(max-width:900px){
   .nav-center,.nav-wa-btn{display:none;}
   .hamburger{display:flex;}
-  .hero{grid-template-columns:1fr;min-height:auto;}
-  .hero-left{padding:100px 5vw 48px;order:2;}
-  .hero-right{order:1;height:55vw;min-height:260px;grid-template-rows:100%;grid-template-columns:1fr 1fr;}
-  .hero-img.span2{grid-column:1;grid-row:1;}
-  .hero-img:nth-child(2){display:none;}
-  .hero-img:nth-child(3){display:none;}
-  .hero-right .hero-img.span2{grid-column:span 2;}
+
+  /* NAV always has bg on mobile so text is visible over image */
+  nav{background:rgba(12,31,19,.9);backdrop-filter:blur(12px);}
+  nav.scrolled{background:rgba(253,252,249,.97);backdrop-filter:blur(24px);border-bottom:1px solid rgba(192,154,64,.12);}
+  .nav-logo-mark{color:var(--parchment);}
+  nav.scrolled .nav-logo-mark{color:var(--forest-deep);}
+  .nav-logo-sub{display:none;}
+  nav.scrolled .hamburger span{background:var(--forest-deep);}
+
+  /* ── HERO MOBILE FIX ── */
+  /* Switch to flex-column: image banner on top, content below */
+  .hero{
+    display:flex;
+    flex-direction:column;
+    min-height:100svh;
+    grid-template-columns:unset;
+    overflow:visible;
+  }
+  /* Image section — full width banner */
+  .hero-right{
+    order:1;
+    width:100%;
+    height:58vw;
+    min-height:230px;
+    max-height:360px;
+    position:relative;
+    overflow:hidden;
+    display:block;
+    padding-top:0;
+    flex-shrink:0;
+  }
+  /* Hide the small grid images, keep only span2 (main image) */
+  .hero-right .hero-img{display:none;}
+  .hero-right .hero-img.span2{
+    display:block;
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+  }
+  .hero-right .hero-img.span2 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform:none;
+  }
+  /* Content section — below image */
+  .hero-left{
+    order:2;
+    flex:1;
+    padding:40px 5vw 48px;
+    grid-column:unset;
+    justify-content:flex-start;
+  }
+  .hero-bg,.hero-bg-img,.hero-bg-grain{
+    position:absolute;
+    top:0;left:0;right:0;
+    height:58vw;
+    max-height:360px;
+  }
+  .hero-scroll-indicator{display:none;}
+  .hero-established{margin-bottom:24px;}
+  .hero-body{font-size:15px;max-width:100%;margin-bottom:32px;}
+  .hero-actions{margin-bottom:40px;}
   .hero-stats{grid-template-columns:repeat(3,1fr);}
   .hero-stat:not(:last-child){padding-right:12px;margin-right:12px;}
   .hero-stat-num{font-size:26px;}
+  /* ── end HERO MOBILE FIX ── */
+
   .hero-actions .btn{padding:13px 22px;font-size:9px;}
   .editorial-intro{grid-template-columns:1fr;gap:40px;padding:64px 5vw;}
   .categories-bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;padding:0 5vw;}
@@ -492,7 +560,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
   .contact-info{padding:60px 5vw;}
   .contact-form-side{padding:60px 5vw;}
   .modal{grid-template-columns:1fr;}
-  .modal-img-side{height:240px;position:relative;}
+  .modal-img-side{height:280px;position:relative;}
   .modal-content{padding:24px 20px;}
   .modal-specs{grid-template-columns:1fr 1fr;}
   .products-body{padding:40px 4vw;}
@@ -504,15 +572,27 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
   .about-hero{padding:72px 5vw 60px;min-height:50vh;}
   .contact-hero{padding:72px 5vw 60px;}
 }
+
+/* ══════════════════════════════════════════
+   RESPONSIVE — 540px (SMALL PHONES)
+══════════════════════════════════════════ */
 @media(max-width:540px){
-  .hero-left{padding:88px 5vw 40px;}
-  .hero-body{font-size:15px;}
-  .hero-actions{gap:10px;}
-  .hero-actions .btn{width:100%;}
+  .hero-right{height:62vw;min-height:210px;max-height:300px;}
+  .hero-left{padding:32px 5vw 40px;}
+  .hero-established{margin-bottom:16px;}
+  .hero-body{font-size:14px;margin-bottom:24px;}
+  .hero-actions{gap:10px;flex-direction:column;align-items:stretch;margin-bottom:28px;}
+  .hero-actions .btn{width:100%;justify-content:center;}
   .hero-stats{gap:0;}
+  .hero-stat-num{font-size:22px;}
+  .hero-stat-label{font-size:7.5px;letter-spacing:.14em;}
+  .hero-stat{padding:12px 0;}
+  .hero-stat:not(:last-child){padding-right:8px;margin-right:8px;}
+
   .featured-scroll{grid-template-columns:1fr;}
   .categories-bento{grid-template-columns:1fr;padding:0 4vw;}
-  .cat-cell:nth-child(n){grid-column:span 1;height:200px;}
+  .cat-cell:nth-child(n){grid-column:span 1 !important;height:200px !important;}
+  .cat-cell:nth-child(1){height:220px !important;}
   .modal-name{font-size:24px;}
   .modal-price{font-size:28px;}
   .order-head{padding:24px 20px 18px;}
@@ -595,9 +675,18 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
       </div>
     </div>
     <div class="hero-right">
-      <div class="hero-img span2"><img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=900&q=85" alt="Premium Dry Fruits" loading="eager"><div class="hero-img-label">Premium Selection</div></div>
-      <div class="hero-img"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=500&q=80" alt="Exotic Spices" loading="eager"><div class="hero-img-label">Exotic Spices</div></div>
-      <div class="hero-img"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&q=80" alt="Gift Hampers" loading="eager"><div class="hero-img-label">Gift Hampers</div></div>
+      <div class="hero-img span2">
+        <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=900&q=80&auto=format&fit=crop" alt="Premium Dry Fruits" loading="eager">
+        <div class="hero-img-label">Premium Selection</div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=500&q=80&auto=format&fit=crop" alt="Exotic Spices" loading="lazy">
+        <div class="hero-img-label">Exotic Spices</div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&q=80&auto=format&fit=crop" alt="Gift Hampers" loading="lazy">
+        <div class="hero-img-label">Gift Hampers</div>
+      </div>
     </div>
     <div class="hero-scroll-indicator"><div class="hero-scroll-line"></div><div class="hero-scroll-text">Scroll to explore</div></div>
   </section>
@@ -626,11 +715,11 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
       <span class="categories-label-right reveal d2" onclick="goTo('products')">View all products</span>
     </div>
     <div class="categories-bento">
-      <div class="cat-cell reveal" onclick="goToCategory('dryfruits')"><img src="https://images.unsplash.com/photo-1567615827386-dbf958a2cce5?w=800&q=80" alt="Dry Fruits" loading="lazy"><div class="cat-overlay"><div class="cat-num">01 / Dry Fruits</div><div class="cat-name">Dry Fruits</div><div class="cat-count">30+ premium varieties</div><div class="cat-explore">Explore →</div></div></div>
-      <div class="cat-cell reveal d1" onclick="goToCategory('spices')"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&q=80" alt="Spices" loading="lazy"><div class="cat-overlay"><div class="cat-num">02 / Spices</div><div class="cat-name">Spices</div><div class="cat-count">50+ exotic varieties</div><div class="cat-explore">Explore →</div></div></div>
-      <div class="cat-cell reveal d2" onclick="goToCategory('gifthampers')"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80" alt="Gift Hampers" loading="lazy"><div class="cat-overlay"><div class="cat-num">03 / Gift Hampers</div><div class="cat-name">Gift Hampers</div><div class="cat-count">Curated luxury boxes</div><div class="cat-explore">Explore →</div></div></div>
-      <div class="cat-cell reveal d1" onclick="goToCategory('dairy')"><img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&q=80" alt="Dairy" loading="lazy"><div class="cat-overlay"><div class="cat-num">04 / Dairy</div><div class="cat-name">Dairy Products</div><div class="cat-count">A2 Ghee, Paneer &amp; more</div><div class="cat-explore">Explore →</div></div></div>
-      <div class="cat-cell reveal d2" onclick="goToCategory('dailyneeds')"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80" alt="Daily Needs" loading="lazy"><div class="cat-overlay"><div class="cat-num">05 / Daily Needs</div><div class="cat-name">Daily Needs</div><div class="cat-count">Essentials &amp; Imports</div><div class="cat-explore">Explore →</div></div></div>
+      <div class="cat-cell reveal" onclick="goToCategory('dryfruits')"><img src="https://images.unsplash.com/photo-1567615827386-dbf958a2cce5?w=800&q=80&auto=format&fit=crop" alt="Dry Fruits" loading="lazy"><div class="cat-overlay"><div class="cat-num">01 / Dry Fruits</div><div class="cat-name">Dry Fruits</div><div class="cat-count">30+ premium varieties</div><div class="cat-explore">Explore →</div></div></div>
+      <div class="cat-cell reveal d1" onclick="goToCategory('spices')"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&q=80&auto=format&fit=crop" alt="Spices" loading="lazy"><div class="cat-overlay"><div class="cat-num">02 / Spices</div><div class="cat-name">Spices</div><div class="cat-count">50+ exotic varieties</div><div class="cat-explore">Explore →</div></div></div>
+      <div class="cat-cell reveal d2" onclick="goToCategory('gifthampers')"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80&auto=format&fit=crop" alt="Gift Hampers" loading="lazy"><div class="cat-overlay"><div class="cat-num">03 / Gift Hampers</div><div class="cat-name">Gift Hampers</div><div class="cat-count">Curated luxury boxes</div><div class="cat-explore">Explore →</div></div></div>
+      <div class="cat-cell reveal d1" onclick="goToCategory('dairy')"><img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&q=80&auto=format&fit=crop" alt="Dairy" loading="lazy"><div class="cat-overlay"><div class="cat-num">04 / Dairy</div><div class="cat-name">Dairy Products</div><div class="cat-count">A2 Ghee, Paneer &amp; more</div><div class="cat-explore">Explore →</div></div></div>
+      <div class="cat-cell reveal d2" onclick="goToCategory('dailyneeds')"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80&auto=format&fit=crop" alt="Daily Needs" loading="lazy"><div class="cat-overlay"><div class="cat-num">05 / Daily Needs</div><div class="cat-name">Daily Needs</div><div class="cat-count">Essentials &amp; Imports</div><div class="cat-explore">Explore →</div></div></div>
     </div>
   </section>
 
@@ -652,7 +741,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 
   <section class="hamper-section">
     <div class="hamper-inner">
-      <div class="hamper-visual"><img class="hamper-img-main" src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&q=85" alt="Gift Hampers" loading="lazy"><div class="hamper-overlay-text"><div class="hamper-tag">Signature Collection</div><div class="hamper-visual-title">The Art of<br><em>Gifting</em></div></div></div>
+      <div class="hamper-visual"><img class="hamper-img-main" src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80&auto=format&fit=crop" alt="Gift Hampers" loading="lazy"><div class="hamper-overlay-text"><div class="hamper-tag">Signature Collection</div><div class="hamper-visual-title">The Art of<br><em>Gifting</em></div></div></div>
       <div class="hamper-content">
         <span class="eyebrow eyebrow-dark reveal">Gift Hampers</span>
         <div class="display-md reveal d1" style="margin-bottom:20px">Curated with<br><em>Intention</em></div>
@@ -734,7 +823,7 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
   <section class="about-story">
     <div class="about-story-img reveal-left">
       <div class="about-story-year-badge"><div class="about-year-num">1978</div><div class="about-year-label">Founded</div></div>
-      <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=700&q=85" alt="Our Heritage" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=700&q=80&auto=format&fit=crop" alt="Our Heritage" loading="lazy">
     </div>
     <div class="reveal-right">
       <span class="eyebrow eyebrow-dark">The Beginning</span>
@@ -874,22 +963,22 @@ footer{background:#080E0A;padding:80px 8vw 40px;}
 
 <script>
 const PRODUCTS=[
-  {id:1,name:'Kashmiri Mamra Almonds',category:'dryfruits',catLabel:'Dry Fruits',badge:'Best Seller',price:899,weight:'500g',img:'https://images.unsplash.com/photo-1600189261867-30e5ffe7b8da?w=600&q=80',desc:'The king of almonds — naturally sweet, thin-skinned Mamra almonds from the valleys of Kashmir. Rich in Vitamin E, omega-3 fatty acids and antioxidants.',specs:[{l:'Origin',v:'Kashmir, India'},{l:'Weight',v:'500g'},{l:'Type',v:'Mamra Grade A'},{l:'Shelf Life',v:'12 Months'}],rating:'4.9 (218 reviews)'},
-  {id:2,name:'California Cashews W240',category:'dryfruits',catLabel:'Dry Fruits',badge:'Premium',price:749,weight:'500g',img:'https://images.unsplash.com/photo-1548184815-8ee69f19d2f9?w=600&q=80',desc:'Plump, ivory-white W240 grade cashews — the perfect grade for snacking and cooking. Naturally buttery with a rich, creamy texture.',specs:[{l:'Origin',v:'Vietnam / India'},{l:'Weight',v:'500g'},{l:'Grade',v:'W240 (Large)'},{l:'Shelf Life',v:'9 Months'}],rating:'4.8 (156 reviews)'},
-  {id:3,name:'Afghan Raisins (Kishmish)',category:'dryfruits',catLabel:'Dry Fruits',badge:'',price:320,weight:'500g',img:'https://images.unsplash.com/photo-1593116539618-3cf73e6e5bc8?w=600&q=80',desc:'Golden, plump raisins from the sun-drenched vineyards of Afghanistan. Naturally sweet with no added sugar — a healthy snack for all ages.',specs:[{l:'Origin',v:'Afghanistan'},{l:'Weight',v:'500g'},{l:'Variety',v:'Sultana'},{l:'Shelf Life',v:'12 Months'}],rating:'4.7 (89 reviews)'},
-  {id:4,name:'Premium Pistachios',category:'dryfruits',catLabel:'Dry Fruits',badge:'New',price:1199,weight:'250g',img:'https://images.unsplash.com/photo-1573851552153-5d5c2e981133?w=600&q=80',desc:'Lightly roasted Iranian pistachios with a satisfying crunch. Perfect for snacking, desserts, or as a gourmet topping.',specs:[{l:'Origin',v:'Iran'},{l:'Weight',v:'250g'},{l:'Process',v:'Roasted & Salted'},{l:'Shelf Life',v:'6 Months'}],rating:'4.9 (67 reviews)'},
-  {id:5,name:'Medjool Dates',category:'dryfruits',catLabel:'Dry Fruits',badge:'Premium',price:599,weight:'500g',img:'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80',desc:'The "King of Dates" — large, caramel-like Medjool dates with a rich, toffee flavour. Naturally sweet and absolutely indulgent.',specs:[{l:'Origin',v:'Jordan / UAE'},{l:'Weight',v:'500g'},{l:'Variety',v:'Medjool Premium'},{l:'Shelf Life',v:'6 Months'}],rating:'4.9 (312 reviews)'},
-  {id:6,name:'Turkish Dried Figs',category:'dryfruits',catLabel:'Dry Fruits',badge:'',price:480,weight:'250g',img:'https://images.unsplash.com/photo-1601301760683-b28c6cfe8f54?w=600&q=80',desc:'Soft, honey-sweet dried figs from Turkey. An ancient superfood rich in dietary fibre, calcium and iron.',specs:[{l:'Origin',v:'Turkey'},{l:'Weight',v:'250g'},{l:'Variety',v:'Smyrna'},{l:'Shelf Life',v:'9 Months'}],rating:'4.6 (78 reviews)'},
-  {id:7,name:'Kashmiri Saffron (Kesar)',category:'spices',catLabel:'Spices',badge:'Best Seller',price:1499,weight:'2g',img:'https://images.unsplash.com/photo-1615485291234-9d694218aee8?w=600&q=80',desc:"Certified Grade A-1 Kashmiri Saffron — deep crimson threads with an intoxicating floral aroma. The world's most precious spice, harvested by hand.",specs:[{l:'Origin',v:'Pampore, Kashmir'},{l:'Weight',v:'2g'},{l:'Grade',v:'Grade A-1 Mongra'},{l:'Shelf Life',v:'36 Months'}],rating:'5.0 (421 reviews)'},
-  {id:8,name:'Black Cardamom',category:'spices',catLabel:'Spices',badge:'',price:399,weight:'100g',img:'https://images.unsplash.com/photo-1599946347371-68eb71b16afc?w=600&q=80',desc:'Smoky, earthy large cardamom from Sikkim — the secret ingredient in authentic biryanis and curries. Intensely aromatic.',specs:[{l:'Origin',v:'Sikkim, India'},{l:'Weight',v:'100g'},{l:'Grade',v:'Bold'},{l:'Shelf Life',v:'24 Months'}],rating:'4.7 (94 reviews)'},
-  {id:9,name:'Ceylon Cinnamon Sticks',category:'spices',catLabel:'Spices',badge:'Premium',price:280,weight:'100g',img:'https://images.unsplash.com/photo-1594226801341-41427b4e5c22?w=600&q=80',desc:'True Ceylon cinnamon — delicate, sweet and complex. Far superior to cassia, with lower coumarin content. Perfect for desserts and teas.',specs:[{l:'Origin',v:'Sri Lanka'},{l:'Weight',v:'100g'},{l:'Type',v:'Ceylon (True Cinnamon)'},{l:'Shelf Life',v:'24 Months'}],rating:'4.8 (67 reviews)'},
-  {id:10,name:'Star Anise',category:'spices',catLabel:'Spices',badge:'',price:220,weight:'100g',img:'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=600&q=80',desc:'Beautiful star-shaped spice with an intense liquorice-like flavour. Essential for chai masala, biryani and five-spice.',specs:[{l:'Origin',v:'Vietnam / China'},{l:'Weight',v:'100g'},{l:'Grade',v:'Whole Stars'},{l:'Shelf Life',v:'24 Months'}],rating:'4.6 (43 reviews)'},
-  {id:11,name:'A2 Bilona Ghee',category:'dairy',catLabel:'Dairy',badge:'Best Seller',price:899,weight:'500ml',img:'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80',desc:'Traditional Bilona method A2 cow ghee — churned from curd, not cream. Golden, aromatic, rich in butyric acid. The purest form of ghee available.',specs:[{l:'Cow Breed',v:'Gir / Sahiwal (Desi)'},{l:'Method',v:'Bilona (Hand-churned)'},{l:'Volume',v:'500ml'},{l:'Shelf Life',v:'18 Months'}],rating:'4.9 (389 reviews)'},
-  {id:12,name:'Fresh Cow Milk Paneer',category:'dairy',catLabel:'Dairy',badge:'Fresh',price:280,weight:'250g',img:'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80',desc:'Fresh, soft paneer made from pure cow milk. No preservatives, no additives — delivered fresh to your door.',specs:[{l:'Milk Type',v:'Full Fat Cow Milk'},{l:'Weight',v:'250g'},{l:'Made',v:'Daily Fresh'},{l:'Shelf Life',v:'4-5 Days (Fridge)'}],rating:'4.8 (134 reviews)'},
-  {id:13,name:'Royal Festive Hamper',category:'gifthampers',catLabel:'Gift Hampers',badge:'Best Seller',price:2499,weight:'Curated Box',img:'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80',desc:'A luxuriously curated hamper — premium Kashmiri almonds, saffron, medjool dates, pistachios, mixed dry fruits and A2 ghee — in an elegant wooden box.',specs:[{l:'Items',v:'8 Premium Products'},{l:'Packaging',v:'Premium Wooden Box'},{l:'Occasion',v:'Diwali / Wedding / Corporate'},{l:'Customizable',v:'Yes'}],rating:'4.9 (267 reviews)'},
-  {id:14,name:'Health & Wellness Hamper',category:'gifthampers',catLabel:'Gift Hampers',badge:'New',price:1499,weight:'Gift Box',img:'https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=600&q=80',desc:'A thoughtful health hamper — A2 ghee, mixed nuts, organic honey, chia seeds and trail mix. The perfect gift for health-conscious loved ones.',specs:[{l:'Items',v:'6 Health Products'},{l:'Packaging',v:'Eco Kraft Box'},{l:'Occasion',v:'Birthday / Get Well Soon'},{l:'Customizable',v:'Yes'}],rating:'4.7 (89 reviews)'},
-  {id:15,name:'Organic Chia Seeds',category:'dailyneeds',catLabel:'Daily Needs',badge:'',price:299,weight:'250g',img:'https://images.unsplash.com/photo-1571047419438-dbf4ef3d703e?w=600&q=80',desc:'Certified organic chia seeds — the ultimate superfood. High in omega-3, protein and dietary fibre. Great for puddings, smoothies and salads.',specs:[{l:'Origin',v:'Mexico / Bolivia'},{l:'Weight',v:'250g'},{l:'Certified',v:'Organic'},{l:'Shelf Life',v:'24 Months'}],rating:'4.7 (112 reviews)'},
-  {id:16,name:'Wild Forest Raw Honey',category:'dailyneeds',catLabel:'Daily Needs',badge:'Premium',price:449,weight:'500g',img:'https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&q=80',desc:'Wild-harvested raw forest honey — unheated, unfiltered, packed with enzymes, pollen and antioxidants. Sourced from tribal beekeepers in Uttarakhand.',specs:[{l:'Origin',v:'Uttarakhand, India'},{l:'Weight',v:'500g'},{l:'Type',v:'Wild Forest Raw'},{l:'Shelf Life',v:'24 Months'}],rating:'4.9 (198 reviews)'},
+  {id:1,name:'Kashmiri Mamra Almonds',category:'dryfruits',catLabel:'Dry Fruits',badge:'Best Seller',price:899,weight:'500g',img:'https://images.unsplash.com/photo-1600189261867-30e5ffe7b8da?w=600&q=80&auto=format&fit=crop',desc:'The king of almonds — naturally sweet, thin-skinned Mamra almonds from the valleys of Kashmir. Rich in Vitamin E, omega-3 fatty acids and antioxidants.',specs:[{l:'Origin',v:'Kashmir, India'},{l:'Weight',v:'500g'},{l:'Type',v:'Mamra Grade A'},{l:'Shelf Life',v:'12 Months'}],rating:'4.9 (218 reviews)'},
+  {id:2,name:'California Cashews W240',category:'dryfruits',catLabel:'Dry Fruits',badge:'Premium',price:749,weight:'500g',img:'https://images.unsplash.com/photo-1548184815-8ee69f19d2f9?w=600&q=80&auto=format&fit=crop',desc:'Plump, ivory-white W240 grade cashews — the perfect grade for snacking and cooking. Naturally buttery with a rich, creamy texture.',specs:[{l:'Origin',v:'Vietnam / India'},{l:'Weight',v:'500g'},{l:'Grade',v:'W240 (Large)'},{l:'Shelf Life',v:'9 Months'}],rating:'4.8 (156 reviews)'},
+  {id:3,name:'Afghan Raisins (Kishmish)',category:'dryfruits',catLabel:'Dry Fruits',badge:'',price:320,weight:'500g',img:'https://images.unsplash.com/photo-1593116539618-3cf73e6e5bc8?w=600&q=80&auto=format&fit=crop',desc:'Golden, plump raisins from the sun-drenched vineyards of Afghanistan. Naturally sweet with no added sugar — a healthy snack for all ages.',specs:[{l:'Origin',v:'Afghanistan'},{l:'Weight',v:'500g'},{l:'Variety',v:'Sultana'},{l:'Shelf Life',v:'12 Months'}],rating:'4.7 (89 reviews)'},
+  {id:4,name:'Premium Pistachios',category:'dryfruits',catLabel:'Dry Fruits',badge:'New',price:1199,weight:'250g',img:'https://images.unsplash.com/photo-1573851552153-5d5c2e981133?w=600&q=80&auto=format&fit=crop',desc:'Lightly roasted Iranian pistachios with a satisfying crunch. Perfect for snacking, desserts, or as a gourmet topping.',specs:[{l:'Origin',v:'Iran'},{l:'Weight',v:'250g'},{l:'Process',v:'Roasted & Salted'},{l:'Shelf Life',v:'6 Months'}],rating:'4.9 (67 reviews)'},
+  {id:5,name:'Medjool Dates',category:'dryfruits',catLabel:'Dry Fruits',badge:'Premium',price:599,weight:'500g',img:'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80&auto=format&fit=crop',desc:'The "King of Dates" — large, caramel-like Medjool dates with a rich, toffee flavour. Naturally sweet and absolutely indulgent.',specs:[{l:'Origin',v:'Jordan / UAE'},{l:'Weight',v:'500g'},{l:'Variety',v:'Medjool Premium'},{l:'Shelf Life',v:'6 Months'}],rating:'4.9 (312 reviews)'},
+  {id:6,name:'Turkish Dried Figs',category:'dryfruits',catLabel:'Dry Fruits',badge:'',price:480,weight:'250g',img:'https://images.unsplash.com/photo-1601301760683-b28c6cfe8f54?w=600&q=80&auto=format&fit=crop',desc:'Soft, honey-sweet dried figs from Turkey. An ancient superfood rich in dietary fibre, calcium and iron.',specs:[{l:'Origin',v:'Turkey'},{l:'Weight',v:'250g'},{l:'Variety',v:'Smyrna'},{l:'Shelf Life',v:'9 Months'}],rating:'4.6 (78 reviews)'},
+  {id:7,name:'Kashmiri Saffron (Kesar)',category:'spices',catLabel:'Spices',badge:'Best Seller',price:1499,weight:'2g',img:'https://images.unsplash.com/photo-1615485291234-9d694218aee8?w=600&q=80&auto=format&fit=crop',desc:"Certified Grade A-1 Kashmiri Saffron — deep crimson threads with an intoxicating floral aroma. The world's most precious spice, harvested by hand.",specs:[{l:'Origin',v:'Pampore, Kashmir'},{l:'Weight',v:'2g'},{l:'Grade',v:'Grade A-1 Mongra'},{l:'Shelf Life',v:'36 Months'}],rating:'5.0 (421 reviews)'},
+  {id:8,name:'Black Cardamom',category:'spices',catLabel:'Spices',badge:'',price:399,weight:'100g',img:'https://images.unsplash.com/photo-1599946347371-68eb71b16afc?w=600&q=80&auto=format&fit=crop',desc:'Smoky, earthy large cardamom from Sikkim — the secret ingredient in authentic biryanis and curries. Intensely aromatic.',specs:[{l:'Origin',v:'Sikkim, India'},{l:'Weight',v:'100g'},{l:'Grade',v:'Bold'},{l:'Shelf Life',v:'24 Months'}],rating:'4.7 (94 reviews)'},
+  {id:9,name:'Ceylon Cinnamon Sticks',category:'spices',catLabel:'Spices',badge:'Premium',price:280,weight:'100g',img:'https://images.unsplash.com/photo-1594226801341-41427b4e5c22?w=600&q=80&auto=format&fit=crop',desc:'True Ceylon cinnamon — delicate, sweet and complex. Far superior to cassia, with lower coumarin content. Perfect for desserts and teas.',specs:[{l:'Origin',v:'Sri Lanka'},{l:'Weight',v:'100g'},{l:'Type',v:'Ceylon (True Cinnamon)'},{l:'Shelf Life',v:'24 Months'}],rating:'4.8 (67 reviews)'},
+  {id:10,name:'Star Anise',category:'spices',catLabel:'Spices',badge:'',price:220,weight:'100g',img:'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=600&q=80&auto=format&fit=crop',desc:'Beautiful star-shaped spice with an intense liquorice-like flavour. Essential for chai masala, biryani and five-spice.',specs:[{l:'Origin',v:'Vietnam / China'},{l:'Weight',v:'100g'},{l:'Grade',v:'Whole Stars'},{l:'Shelf Life',v:'24 Months'}],rating:'4.6 (43 reviews)'},
+  {id:11,name:'A2 Bilona Ghee',category:'dairy',catLabel:'Dairy',badge:'Best Seller',price:899,weight:'500ml',img:'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80&auto=format&fit=crop',desc:'Traditional Bilona method A2 cow ghee — churned from curd, not cream. Golden, aromatic, rich in butyric acid. The purest form of ghee available.',specs:[{l:'Cow Breed',v:'Gir / Sahiwal (Desi)'},{l:'Method',v:'Bilona (Hand-churned)'},{l:'Volume',v:'500ml'},{l:'Shelf Life',v:'18 Months'}],rating:'4.9 (389 reviews)'},
+  {id:12,name:'Fresh Cow Milk Paneer',category:'dairy',catLabel:'Dairy',badge:'Fresh',price:280,weight:'250g',img:'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80&auto=format&fit=crop',desc:'Fresh, soft paneer made from pure cow milk. No preservatives, no additives — delivered fresh to your door.',specs:[{l:'Milk Type',v:'Full Fat Cow Milk'},{l:'Weight',v:'250g'},{l:'Made',v:'Daily Fresh'},{l:'Shelf Life',v:'4-5 Days (Fridge)'}],rating:'4.8 (134 reviews)'},
+  {id:13,name:'Royal Festive Hamper',category:'gifthampers',catLabel:'Gift Hampers',badge:'Best Seller',price:2499,weight:'Curated Box',img:'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80&auto=format&fit=crop',desc:'A luxuriously curated hamper — premium Kashmiri almonds, saffron, medjool dates, pistachios, mixed dry fruits and A2 ghee — in an elegant wooden box.',specs:[{l:'Items',v:'8 Premium Products'},{l:'Packaging',v:'Premium Wooden Box'},{l:'Occasion',v:'Diwali / Wedding / Corporate'},{l:'Customizable',v:'Yes'}],rating:'4.9 (267 reviews)'},
+  {id:14,name:'Health & Wellness Hamper',category:'gifthampers',catLabel:'Gift Hampers',badge:'New',price:1499,weight:'Gift Box',img:'https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=600&q=80&auto=format&fit=crop',desc:'A thoughtful health hamper — A2 ghee, mixed nuts, organic honey, chia seeds and trail mix. The perfect gift for health-conscious loved ones.',specs:[{l:'Items',v:'6 Health Products'},{l:'Packaging',v:'Eco Kraft Box'},{l:'Occasion',v:'Birthday / Get Well Soon'},{l:'Customizable',v:'Yes'}],rating:'4.7 (89 reviews)'},
+  {id:15,name:'Organic Chia Seeds',category:'dailyneeds',catLabel:'Daily Needs',badge:'',price:299,weight:'250g',img:'https://images.unsplash.com/photo-1571047419438-dbf4ef3d703e?w=600&q=80&auto=format&fit=crop',desc:'Certified organic chia seeds — the ultimate superfood. High in omega-3, protein and dietary fibre. Great for puddings, smoothies and salads.',specs:[{l:'Origin',v:'Mexico / Bolivia'},{l:'Weight',v:'250g'},{l:'Certified',v:'Organic'},{l:'Shelf Life',v:'24 Months'}],rating:'4.7 (112 reviews)'},
+  {id:16,name:'Wild Forest Raw Honey',category:'dailyneeds',catLabel:'Daily Needs',badge:'Premium',price:449,weight:'500g',img:'https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&q=80&auto=format&fit=crop',desc:'Wild-harvested raw forest honey — unheated, unfiltered, packed with enzymes, pollen and antioxidants. Sourced from tribal beekeepers in Uttarakhand.',specs:[{l:'Origin',v:'Uttarakhand, India'},{l:'Weight',v:'500g'},{l:'Type',v:'Wild Forest Raw'},{l:'Shelf Life',v:'24 Months'}],rating:'4.9 (198 reviews)'},
 ];
 
 const OWNER_WA='919561720680';
